@@ -1,6 +1,6 @@
 # 前言
 为了不被时代的洪流所淹没，还是要不顾一切的奔跑！
-
+Absorb what is useful, discard what is not, and add what is uniquely your own。
 # 第1章 Ipython:超越Python
 
 
